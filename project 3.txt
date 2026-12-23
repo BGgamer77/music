@@ -1,0 +1,52 @@
+
+$:  arrange(
+  [2, stack(
+  note(" g4 b4 d5 b4 ").sound("piano"),
+  note(" g3 d4 b4 e4").sound("piano").slow(2)
+)],
+[2, stack(
+  note(" a4 c5 e5 c5").sound("piano").gain(0.5),
+  note(" c3 e3 g3 d4").sound("piano").slow(2)
+)],
+[2, stack(
+note(" b4 d5 g5 d5").sound("piano"),
+note("g3 b3 d4 b3 ").sound("piano").slow(2)
+)],
+ [2, stack(
+note(" a4 d5 f#5 d5 ").sound("piano"),
+note("d4 f#4 a5 f#4  ").sound("piano").slow(2)
+ )]
+  )
+$:note(" g3 d4 g4 ~ d4 a3 d4 ~ ").sound("piano")
+.slow(2)
+.gain(0.5)
+
+$: note(" e3 d3 c3 g2").sound("piano")
+  .slow(2)
+.gain(0.5)
+
+$: note(" d5 g5  a5 g5 ").sound("piano")
+.slow(2)
+.gain(0.6)
+
+$: note(" a3 d3 c3 g2").sound("piano")
+.slow(2)
+.gain(0.5)
+
+$:note("g5 b5 d5 b5").sound("piano")
+.slow(2)
+.gain(0.5)
+//last one something peaceful
+
+$: note(" g4 b4 d5 g5 ~ d5 b4 g4").sound("piano")
+.slow(2)
+.gain(0.4)
+
+.punchcard()
+
+
+
+
+
+
+
