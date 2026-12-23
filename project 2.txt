@@ -1,0 +1,42 @@
+setcpm(70/4)
+
+// Main melody
+$: arrange(
+  [4, stack(
+    note("E4 G4 A4 G4").sound("piano"),
+    note("C4 E4 G4 E4").sound("piano").slow(2)
+  )],
+  [4, stack(
+    note("D4 E4 G4 A4").sound("piano"),
+    note("F3 A3 C4 A3").sound("piano").slow(2)
+  )]
+)
+
+// Background melody
+$: note("C3 E3 G3 ~ A3 G3 E3 ~")
+  .sound("piano")
+  .slow(2)
+  .gain(0.4)
+
+// High piano notes
+$: note("~ E5 ~ G5 ~ A5 ~ G5")
+  .sound("piano")
+  .slow(2)
+  .gain(0.3)
+
+// Gentle piano rhythm
+$: note("C4 ~ G4 ~ E4 ~ G4 ~")
+  .sound("piano")
+  .slow(2)
+  .gain(0.5)
+
+// Punchcard rhythm
+$: note("C3 ~ ~ ~ G3 ~ ~ ~")
+  .sound("piano")
+  .punchcard()
+
+// Extra soft melody
+$: note("E4 ~ D4 ~ C4 ~ G3 ~")
+  .sound("piano")
+  .slow(2)
+  .gain(0.3)

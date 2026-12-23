@@ -1,0 +1,26 @@
+$:note("c4 a2 c4 a2 c4 a2 d e d a ")
+.sound("piano")
+.slow(2.5)
+.gain(1)
+._punchcard()
+ $: note(" a a2 a a2")
+.sound("gm_orchestral_harp")
+  .gain(1)
+
+
+
+$:arrange(
+  [1,"silent"],
+[1,s("gm_orchestral_harp").gain(1)]
+  
+)
+
+$: note("a a f a")
+  .sound("gm_shamisen")
+ .gain(0.4)
+
+
+$:s("tb ~~ tb ~~ tb  ~~ tb ~~")
+.gain(5)
+.slow(2)
+
