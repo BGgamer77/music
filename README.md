@@ -43,9 +43,6 @@ The main purpose of this project was to explore music creation through programmi
 3. Press the Play button to listen to the composition.
 
 ## Repository Structure
-
-## Repository Structure
-
 music
 ├── README.md
 ├── index.html
