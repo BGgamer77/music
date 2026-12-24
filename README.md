@@ -43,7 +43,7 @@ The main purpose of this project was to explore music creation through programmi
 3. Press the Play button to listen to the composition.
 
 ## Repository Structure
-music
+music/
 ├── README.md
 ├── index.html
 ├── project 1.txt
@@ -54,6 +54,8 @@ music
 ├── project 3 beat.wav
 ├── project 4.txt
 └── project 4 beat.wav
+
+
 ## Conclusion
 
 This project helped me understand the basics of coding through music. I learned how to create musical patterns, experiment with different sounds and organize my work using GitHub.
